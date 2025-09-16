@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.year{
+  background-color:linear-gradient( to left, #f9c7be, #f3a2a2);
+  color: rgb(0, 0, 0);
+  text-align: center;
+  margin-bottom: auto;
+  -ms-flex-align: center;
+  padding: 10px 0;
+  font-style: italic;
+  font-size: 50px;
+  
+}
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient( to left, #f9c7be, #f3a2a2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+}
+
+
+
+.calendar {
+  width: 950px;
+  height:770px;
+  background-color: white;
+
+  
+}
+
+
+.month {
+  background-color:  #fffffff0;
+  height: 100px;
+  color: rgb(1, 0, 0);
+  text-align: center;
+  font-size: 35px;
+  padding: 20px 0;
+  font-style: italic;
+
+}
+
+.weekdays, .days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+}
+
+.weekdays div {
+  background-color:#f8ccccf0;
+  padding: 10px 0;
+  font-weight: bold;
+  font-style: initial;
+  font-size: 35px;
+}
+
+.days div {
+  padding: 15px 0;
+  border: 1px solid #eee;
+}
+
+.days div.empty {
+  background-color: #f9f9f9;
+  border: none;
+}
+
+a:visited {
+  color: rgb(253, 249, 250);
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: rgb(0, 0, 0);
+  background-color: transparent;
+  text-decoration: underline;
+}
+a:active {
+  color: rgb(245, 3, 205);
+  background-color: transparent;
+  text-decoration: underline;
+}
